@@ -19,7 +19,9 @@ The main page, after login
 
 User Management. Simple add/remove users
  
-![image](https://user-images.githubusercontent.com/80181538/227527911-a1bb3c40-c38f-4e28-8e9d-f2430dc546ae.png)
+![image](https://user-images.githubusercontent.com/80181538/227726816-0782de91-e2bf-415b-b909-e4bcbe6a7911.png)
+
+
 
 
 Click on User Management to add/approve/delete users. Add job titles and departments
