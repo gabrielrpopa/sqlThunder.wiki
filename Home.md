@@ -10,12 +10,7 @@ Landing area
 
 Login page 
  
-
-![image](https://user-images.githubusercontent.com/80181538/227527872-ea4c9b4d-8f30-405c-aaf6-d7305722c114.png)
-
-
-
-
+![image](https://user-images.githubusercontent.com/80181538/227726192-967fcbd9-fba5-4156-8ca6-9aa305e90a22.png)
 
 Main page, after login
  
